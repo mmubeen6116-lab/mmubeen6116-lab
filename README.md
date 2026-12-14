@@ -45,5 +45,10 @@ An ambitious AI assistant project featuring intelligent interaction and automati
 - LinkedIn: https://www.linkedin.com/in/muhammad-mubeen-807672446/
 
 ---
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mmubeen6116-lab&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mmubeen6116-lab&layout=compact&theme=tokyonight)
 
 ⭐ Thanks for visiting my GitHub profile!
